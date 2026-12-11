@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .card { fill: #f8fafc; stroke: #0284c7; stroke-width: 1.5px; rx: 10px; ry: 10px; filter: drop-shadow(0 2px 4px rgba(2, 132, 199, 0.08)); }
+      .text-title { font-family: Inter, system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .text-desc { font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 500; fill: #475569; text-anchor: middle; }
+      .arrow-line { stroke: #0284c7; stroke-width: 2px; fill: none; stroke-linecap: round; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 2 L 8 5 L 0 8 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="160" class="bg"/>
+
+  <!-- CARD 1 -->
+  <g transform="translate(40, 10)">
+    <rect width="250" height="140" class="card"/>
+    <text x="125" y="48" class="text-title">Windows Task</text>
+    <text x="125" y="70" class="text-title">Scheduler</text>
+    <text x="125" y="102" class="text-desc">local batch scripts</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M 305 80 L 345 80" class="arrow-line" marker-end="url(#arrow)"/>
+
+  <!-- CARD 2 -->
+  <g transform="translate(355, 10)">
+    <rect width="250" height="140" class="card"/>
+    <text x="125" y="52" class="text-title">Azure DevOps</text>
+    <text x="125" y="77" class="text-desc">variable-group</text>
+    <text x="125" y="100" class="text-desc">secrets</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M 620 80 L 660 80" class="arrow-line" marker-end="url(#arrow)"/>
+
+  <!-- CARD 3 -->
+  <g transform="translate(670, 10)">
+    <rect width="250" height="140" class="card"/>
+    <text x="125" y="52" class="text-title">GitHub Actions</text>
+    <text x="125" y="77" class="text-desc">self-hosted</text>
+    <text x="125" y="100" class="text-desc">runner</text>
+  </g>
+
+</svg>

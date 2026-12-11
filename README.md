@@ -13,10 +13,7 @@ Reliability comes from appropriate design, validation, and orchestration, not fr
 
 ## One pipeline, three ways to run it
 
-```mermaid
-flowchart LR
-    A["Windows Task Scheduler<br/>local batch scripts"] --> B["Azure DevOps<br/>variable-group secrets"] --> C["GitHub Actions<br/>self-hosted runner"]
-```
+<img src="docs/pipeline.svg" alt="Pipeline" style="max-width:100%;height:auto;">
 
 1. **Local automation.** `run_all_pipelines.bat` coordinates execution through Windows Task Scheduler. It's enough for lightweight workflows.
 2. **Azure DevOps.** `azure-pipelines.yml` with a self-hosted agent. Sensitive values come from variable groups, never from the scripts.
