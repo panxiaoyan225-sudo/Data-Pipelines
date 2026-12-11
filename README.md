@@ -4,7 +4,7 @@
 
 > Analytical and AI systems are only as dependable as the data they receive.
 
-A pipeline has to do more than move records. It has to handle changing inputs, protect credentials, validate structure and logic, manage failures, and make every run observable. I built this use case to demonstrate these principles through practical patterns:**API ingestion, SQL processing, data-quality validation, database connectivity, monitoring, and workflow automation**.
+A pipeline has to do more than move records. It has to handle changing inputs, protect credentials, validate structure and logic, manage failures, and make every run observable. I built this use case to demonstrate these principles through practical patterns: **API ingestion, SQL processing, data-quality validation, database connectivity, monitoring, and workflow automation**.
 
 > **4 GB → under 200 MB.**  
 > The RAM overhead I observed when I moved a workload from container-based to native execution. One local setup, not a general benchmark.
